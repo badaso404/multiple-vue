@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung",
+    "price": 100,
+    "description": "Description for product 1",
+    "owner": {
+      "name": "Alex",
+      "email": "alex@gmai.com",
+      "phone": "1234567890"
+    },
+    "scopes": [],
+    "apiResources": [],
+    "proxies": []
+  },
+  {
+    "id": 2,
+    "name": "Hp",
+    "price": 200,
+    "description": "Description for product 2",
+    "owner": {
+      "name": "John",
+      "email": "john@email.com",
+      "phone": "0987654321"
+    },
+    "scopes": [],
+    "apiResources": [],
+    "proxies": []
+  },
+  {
+    "id": 3,
+    "name": "Asus",
+    "price": 300,
+    "description": "Description for product 3",
+    "owner": {
+      "name": "Jane",
+      "email": "jane@email.com",
+      "phone": "1122334455"
+    },
+    "scopes": [],
+    "apiResources": [],
+    "proxies": []
+  },
+  {
+    "id": 4,
+    "name": "Dell",
+    "price": 400,
+    "description": "Description for product 4",
+    "owner": {
+      "name": "Mike",
+      "email": "mike@email.com",
+      "phone": "5566778899"
+    },
+    "scopes": [],
+    "apiResources": [],
+    "proxies": []
+  },
+  {
+    "id": 5,
+    "name": "Macbook",
+    "price": 500,
+    "description": "Description for product 5",
+    "owner": {
+      "name": "Sarah",
+      "email": "sarah@email.com",
+      "phone": "9988776655"
+    },
+    "scopes": [],
+    "apiResources": [],
+    "proxies": []
+  }
+]
